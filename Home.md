@@ -1,4 +1,5 @@
-https://www.syncfusion.com/blogs/post/top-10-git-commands-every-developer-should-know.aspx
+[https://www.syncfusion.com/blogs/post/top-10-git-commands-every-developer-should-know.aspx](https://www.syncfusion.com/blogs/post/top-10-git-commands-every-developer-should-know.aspx)
+
 
 Create a New Git Branch
 git branch <new_branch_name>
