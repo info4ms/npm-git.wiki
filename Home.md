@@ -56,6 +56,8 @@ The command automatically creates the branch in a remote repository. The -u opti
 
 ---------------------------
 Tracking Branches
+https://stackoverflow.com/questions/4693588/what-is-a-tracking-branch
+[[what-is-a-tracking-branch](https://stackoverflow.com/questions/4693588/what-is-a-tracking-branch)](https://stackoverflow.com/questions/4693588/what-is-a-tracking-branch)
 
 Checking out a local branch from a remote branch automatically creates what is called a tracking branch. Tracking branches are local branches that have a direct relationship to a remote branch. If you’re on a tracking branch and type git push, Git automatically knows which server and branch to push to. Also, running git pull while on one of these branches fetches all the remote references and then automatically merges in the corresponding remote branch.
 
